@@ -1,0 +1,6 @@
+{
+  "name": "Nocturne — Stained Glass Spatial Portfolio",
+  "description": "A dark architectural 3D portfolio space surrounded by medieval stained-glass windows with live mouse-driven physical light refraction and caustic projection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
